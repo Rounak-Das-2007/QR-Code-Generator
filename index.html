@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Generator | Create & Download QR Codes</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1><i class="fas fa-qrcode"></i> QR Code Generator</h1>
+            <p>Create customized QR codes for URLs, text, contact info, and more. Download your QR codes as PNG images.</p>
+        </div>
+
+        <div class="input-section">
+            <div class="input-group">
+                <i class="fas fa-pen"></i>
+                <input type="text" id="inputText" placeholder="Enter URL, text, or any data to encode...">
+            </div>
+            
+            <div class="button-group">
+                <button class="btn btn-generate" id="generateBtn">
+                    <i class="fas fa-bolt"></i> Generate QR Code
+                </button>
+                <button class="btn btn-download" id="downloadBtn" disabled>
+                    <i class="fas fa-download"></i> Download PNG
+                </button>
+                <button class="btn btn-clear" id="clearBtn">
+                    <i class="fas fa-trash-alt"></i> Clear
+                </button>
+            </div>
+        </div>
+
+        <div class="qrcode-container">
+            <div id="qrcode">
+                <div class="placeholder">
+                    <i class="fas fa-qrcode"></i>
+                    <h3>Your QR Code Will Appear Here</h3>
+                    <p>Enter text above and click "Generate QR Code"</p>
+                </div>
+            </div>
+            
+            <div class="qr-controls" id="qrControls">
+                <button class="control-btn" id="colorBlue">
+                    <i class="fas fa-palette" style="color: #2575fc;"></i> Blue
+                </button>
+                <button class="control-btn" id="colorGreen">
+                    <i class="fas fa-palette" style="color: #2ecc71;"></i> Green
+                </button>
+                <button class="control-btn" id="colorRed">
+                    <i class="fas fa-palette" style="color: #e74c3c;"></i> Red
+                </button>
+                <button class="control-btn" id="colorBlack">
+                    <i class="fas fa-palette"></i> Black
+                </button>
+            </div>
+        </div>
+
+        <div class="history-section" id="historySection">
+            <h3><i class="fas fa-history"></i> Recently Generated</h3>
+            <div class="history-list" id="historyList">
+                <!-- History items will be added here dynamically -->
+                <div class="empty-history">
+                    <p>No QR codes generated yet. Create your first one above!</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>QR Code Generator v2.0 | Made with <i class="fas fa-heart" style="color: #e74c3c;"></i> for easy QR code creation</p>
+        </div>
+    </div>
+
+    <!-- QR Code Library -->
+    <script src="https://cdn.rawgit.com/davidshimjs/qrcodejs/gh-pages/qrcode.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
